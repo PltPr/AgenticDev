@@ -1,0 +1,11 @@
+using System;
+using AgenticDevTeam.Api.Models;
+
+namespace AgenticDev.API.Interfaces;
+
+public interface IAgentOrchestrator
+{
+    Task ProcessTaskAsync(
+        AiTask task,
+        CancellationToken cancellationToken = default);
+}

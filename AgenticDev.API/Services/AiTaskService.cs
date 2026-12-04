@@ -1,0 +1,75 @@
+using System;
+using AgenticDev.API.Data;
+using AgenticDev.API.Dtos.Tasks;
+using AgenticDev.API.Interfaces;
+using AgenticDevTeam.Api.Models;
+
+namespace AgenticDev.API.Services;
+
+public class AiTaskService : IAiTaskService
+{
+    private readonly IAiTaskQueue _taskQueue;
+    private readonly AgenticDevDbContext _dbContext;
+    public AiTaskService(IAiTaskQueue taskQueue, AgenticDevDbContext dbContext)
+    {
+        _taskQueue = taskQueue;
+        _dbContext = dbContext;
+    }
+
+    public async Task<bool> ApproveTaskAsync(Guid id, CancellationToken cancellationToken = default)
+    {
+        var task = await _dbContext.AiTasks.FindAsync(id, cancellationToken);
+
+        if (task is null ||
+        task.Status != AiTaskStatus.AwaitingApproval)
+        {
+            return false;
+        }
+        task.Status = AiTaskStatus.Developing;
+        await _dbContext.SaveChangesAsync(cancellationToken);
+        await _taskQueue.EnqueueAsync(task, cancellationToken);
+        return true;
+    }
+
+    public async Task<AiTask> CreateTaskAsync(string description, string projectPath, CancellationToken cancellationToken = default)
+    {
+        var task = new AiTask
+        {
+            Id = Guid.NewGuid(),
+            Description = description,
+            ProjectPath = projectPath,
+            Status = AiTaskStatus.Pending,
+            CreatedAt = DateTime.UtcNow
+        };
+
+        _dbContext.AiTasks.Add(task);
+        await _dbContext.SaveChangesAsync(cancellationToken);
+
+        await _taskQueue.EnqueueAsync(task, cancellationToken);
+        return task;
+    }
+
+    public async Task<AiTask?> GetTaskByIdAsync(Guid id, CancellationToken cancellationToken = default)
+    {
+        var task = await _dbContext.AiTasks.FindAsync(id, cancellationToken);
+        
+
+        return task;
+    }
+
+    public async Task<bool> RejectTaskAsync(Guid id, CancellationToken cancellationToken = default)
+    {
+        var task = await _dbContext.AiTasks.FindAsync(id, cancellationToken);
+
+        if (task is null ||
+        task.Status != AiTaskStatus.AwaitingApproval)
+        {
+            return false;
+        }
+        task.Status = AiTaskStatus.Rejected;
+
+        await _dbContext.SaveChangesAsync(cancellationToken);
+        return true;
+    }
+
+}
