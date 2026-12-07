@@ -6,6 +6,6 @@ namespace AgenticDev.API.Interfaces;
 public interface IAgentOrchestrator
 {
     Task ProcessTaskAsync(
-        AiTask task,
+        Guid taskId,
         CancellationToken cancellationToken = default);
 }

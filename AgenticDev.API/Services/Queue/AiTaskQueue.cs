@@ -7,7 +7,7 @@ namespace AgenticDev.API.Services.Queue;
 
 public class AiTaskQueue : IAiTaskQueue
 {
-    private readonly Channel<AiTask> _queue;
+    private readonly Channel<Guid> _queue;
 
     public AiTaskQueue()
     {
@@ -18,17 +18,17 @@ public class AiTaskQueue : IAiTaskQueue
             SingleWriter = false
         };
 
-        _queue = Channel.CreateBounded<AiTask>(options);
+        _queue = Channel.CreateBounded<Guid>(options);
     }
 
     public async ValueTask EnqueueAsync(
-        AiTask task,
+        Guid taskId,
         CancellationToken cancellationToken = default)
     {
-        await _queue.Writer.WriteAsync(task, cancellationToken);
+        await _queue.Writer.WriteAsync(taskId, cancellationToken);
     }
 
-    public async ValueTask<AiTask> DequeueAsync(
+    public async ValueTask<Guid> DequeueAsync(
         CancellationToken cancellationToken)
     {
         return await _queue.Reader.ReadAsync(cancellationToken);

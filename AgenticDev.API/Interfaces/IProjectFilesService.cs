@@ -12,4 +12,8 @@ public interface IProjectFilesService
         string projectPath,
         string relativePath,
         CancellationToken cancellationToken = default);
+
+    Task WriteFileAsync(string projectPath, string relativePath, string content, CancellationToken cancellationToken = default);
+    Task CreateFileAsync(string projectPath, string relativePath, string content, CancellationToken cancellationToken = default);
+    Task<bool> DeleteFileAsync(string projectPath, string relativePath, CancellationToken cancellationToken = default);
 }

@@ -32,18 +32,17 @@ public class AiTaskWorker : BackgroundService
         {
             try
             {
-                var task = await _taskQueue.DequeueAsync(stoppingToken);
+                var taskId = await _taskQueue.DequeueAsync(stoppingToken);
 
                 _logger.LogInformation(
-                    "Received AI task {TaskId}: {Description}",
-                    task.Id,
-                    task.Description);
+                    "Received AI task {TaskId}",
+                    taskId);
 
                 using var scope = _scopeFactory.CreateScope();
 
                 var orchestrator = scope.ServiceProvider.GetRequiredService<IAgentOrchestrator>();
 
-                await orchestrator.ProcessTaskAsync(task, stoppingToken);
+                await orchestrator.ProcessTaskAsync(taskId, stoppingToken);
 
                 // Tutaj później pobierzemy IAgentOrchestrator
                 // i przekażemy mu odebrane zadanie.

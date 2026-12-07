@@ -27,7 +27,7 @@ public class AiTaskService : IAiTaskService
         }
         task.Status = AiTaskStatus.Developing;
         await _dbContext.SaveChangesAsync(cancellationToken);
-        await _taskQueue.EnqueueAsync(task, cancellationToken);
+        await _taskQueue.EnqueueAsync(id, cancellationToken);
         return true;
     }
 
@@ -45,7 +45,7 @@ public class AiTaskService : IAiTaskService
         _dbContext.AiTasks.Add(task);
         await _dbContext.SaveChangesAsync(cancellationToken);
 
-        await _taskQueue.EnqueueAsync(task, cancellationToken);
+        await _taskQueue.EnqueueAsync(task.Id, cancellationToken);
         return task;
     }
 

@@ -28,9 +28,6 @@ namespace AgenticDev.API.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
-                    b.Property<DateTime?>("CompletedAt")
-                        .HasColumnType("datetime2");
-
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
 
@@ -38,12 +35,39 @@ namespace AgenticDev.API.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("DeveloperChanges")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime?>("DeveloperCompletedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("DeveloperSummary")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<bool?>("IsBuildSuccess")
+                        .HasColumnType("bit");
+
                     b.Property<string>("Plan")
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime?>("PlannedCompletedAt")
+                        .HasColumnType("datetime2");
 
                     b.Property<string>("ProjectPath")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<bool?>("ReviewApproved")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("ReviewIssues")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ReviewSummary")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime?>("ReviewedAt")
+                        .HasColumnType("datetime2");
 
                     b.Property<int>("Status")
                         .HasColumnType("int");

@@ -16,5 +16,20 @@ public class AiTask
 
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 
-    public DateTime? CompletedAt { get; set; }
+    public DateTime? PlannedCompletedAt { get; set; }
+
+    public string? DeveloperSummary { get; set; }
+
+    public string? DeveloperChanges { get; set; }
+
+    public DateTime? DeveloperCompletedAt { get; set; }
+    public bool? ReviewApproved { get; set; }
+    public bool? IsBuildSuccess { get; set; }
+
+    public string? ReviewSummary { get; set; }
+
+    public string? ReviewIssues { get; set; }
+
+    public DateTime? ReviewedAt { get; set; }
+
 }

@@ -1,7 +1,10 @@
-using AgenticDev.API.Agents;
+using AgenticDev.API.Agents.Developer;
+using AgenticDev.API.Agents.Planner;
+using AgenticDev.API.Agents.Reviewer;
 using AgenticDev.API.Data;
 using AgenticDev.API.Interfaces;
 using AgenticDev.API.Services;
+using AgenticDev.API.Services.AI;
 using AgenticDev.API.Services.Queue;
 using AgenticDev.API.Services.Workers;
 using Microsoft.Agents.AI;
@@ -22,27 +25,16 @@ builder.Services.AddScoped<IAiTaskService, AiTaskService>();
 builder.Services.AddScoped<IAgentOrchestrator, AgentOrchestrator>();
 builder.Services.AddHostedService<AiTaskWorker>();
 builder.Services.AddScoped<IPlannerAgent, PlannerAgent>();
-
+builder.Services.AddScoped<IDeveloperAgent, DeveloperAgent>();
+builder.Services.AddScoped<IReviewerAgent, ReviewerAgent>();
+builder.Services.AddScoped<IProjectFilesService, ProjectFilesService>();
+builder.Services.AddScoped<IModelClientFactory, OllamaModelClientFactory>();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddControllers();
 
-builder.Services.AddSingleton<IChatClient>(_ =>
-{
-    return new OllamaApiClient(
-        new Uri("http://localhost:11434"),
-        "qwen2.5-coder:7b");
-});
 
-builder.Services.AddSingleton<AIAgent>(sp =>
-{
-    var chatClient = sp.GetRequiredService<IChatClient>();
-    return chatClient.AsAIAgent(
-        name: "Planner",
-        instructions: PlannerInstruction.SystemPrompt
-    );
-});
 
 
 var app = builder.Build();

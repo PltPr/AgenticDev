@@ -179,3 +179,5 @@ C:\AgenticDev\AgenticDev.API\bin\Debug\net10.0\runtimes\win-x86\native\msalrunti
 C:\AgenticDev\AgenticDev.API\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
 C:\AgenticDev\AgenticDev.API\bin\Debug\net10.0\dotnet-tools.json
 C:\AgenticDev\AgenticDev.API\bin\Debug\net10.0\OllamaSharp.dll
+C:\AgenticDev\AgenticDev.API\obj\Debug\net10.0\AgenticDev.API.sourcelink.json
+C:\AgenticDev\AgenticDev.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

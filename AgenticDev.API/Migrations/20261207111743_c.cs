@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace AgenticDev.API.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreate : Migration
+    public partial class c : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -21,7 +21,15 @@ namespace AgenticDev.API.Migrations
                     Status = table.Column<int>(type: "int", nullable: false),
                     Plan = table.Column<string>(type: "nvarchar(max)", nullable: true),
                     CreatedAt = table.Column<DateTime>(type: "datetime2", nullable: false),
-                    CompletedAt = table.Column<DateTime>(type: "datetime2", nullable: true)
+                    PlannedCompletedAt = table.Column<DateTime>(type: "datetime2", nullable: true),
+                    DeveloperSummary = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    DeveloperChanges = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    DeveloperCompletedAt = table.Column<DateTime>(type: "datetime2", nullable: true),
+                    ReviewApproved = table.Column<bool>(type: "bit", nullable: true),
+                    IsBuildSuccess = table.Column<bool>(type: "bit", nullable: true),
+                    ReviewSummary = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    ReviewIssues = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    ReviewedAt = table.Column<DateTime>(type: "datetime2", nullable: true)
                 },
                 constraints: table =>
                 {

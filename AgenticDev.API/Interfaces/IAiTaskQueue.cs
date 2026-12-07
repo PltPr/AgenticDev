@@ -6,9 +6,9 @@ namespace AgenticDev.API.Interfaces;
 public interface IAiTaskQueue
 {
     ValueTask EnqueueAsync(
-        AiTask task,
+        Guid taskId,
         CancellationToken cancellationToken = default);
 
-    ValueTask<AiTask> DequeueAsync(
+    ValueTask<Guid> DequeueAsync(
         CancellationToken cancellationToken);
 }
