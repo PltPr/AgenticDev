@@ -104,6 +104,18 @@
           }
         }
       }
+    },
+    "/api/Task/projects": {
+      "get": {
+        "tags": [
+          "Task"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
     }
   },
   "components": {

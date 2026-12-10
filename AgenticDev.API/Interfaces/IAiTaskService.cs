@@ -1,4 +1,5 @@
 using System;
+using AgenticDev.API.Dtos.Tasks;
 using AgenticDevTeam.Api.Models;
 
 namespace AgenticDev.API.Interfaces;
@@ -21,4 +22,6 @@ public interface IAiTaskService
     Task<bool> RejectTaskAsync(
         Guid id,
         CancellationToken cancellationToken = default);
+
+    Task<List<ProjectTasksResponseDto>> GetProjectsAsync(CancellationToken cancellationToken = default);
 }

@@ -3,6 +3,7 @@ using AgenticDev.API.Data;
 using AgenticDev.API.Dtos.Tasks;
 using AgenticDev.API.Interfaces;
 using AgenticDevTeam.Api.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace AgenticDev.API.Services;
 
@@ -47,6 +48,23 @@ public class AiTaskService : IAiTaskService
 
         await _taskQueue.EnqueueAsync(task.Id, cancellationToken);
         return task;
+    }
+
+    public async Task<List<ProjectTasksResponseDto>> GetProjectsAsync(CancellationToken cancellationToken = default)
+    {
+        var tasks = await _dbContext.AiTasks.AsNoTracking().OrderByDescending(t => t.CreatedAt).ToListAsync(cancellationToken);
+        return tasks.GroupBy(t=>t.ProjectPath)
+            .Select(group => new ProjectTasksResponseDto
+            {
+                ProjectPath = group.Key,
+                Tasks = group.Select(t=> new ProjectSignleTaskDto
+                {
+                    Id = t.Id,
+                    Description = t.Description,
+                    Status = t.Status,
+                    CreatedAt = t.CreatedAt
+                }).ToList()
+            }).ToList();
     }
 
     public async Task<AiTask?> GetTaskByIdAsync(Guid id, CancellationToken cancellationToken = default)

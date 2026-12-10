@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\AgenticDev\\AgenticDev.API\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\models\\aitask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|solutionrelative:models\\aitask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|solutionrelative:controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\services\\agentorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|solutionrelative:services\\agentorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\agents\\reviewer\\reviewertools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|solutionrelative:agents\\reviewer\\reviewertools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\models\\aitask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|solutionrelative:models\\aitask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{08EA2DDC-2CD6-6F92-5854-B2F3FBA0B043}|AgenticDev.API.csproj|c:\\agenticdev\\agenticdev.api\\agents\\reviewer\\reviewerinstruction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -74,7 +86,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 724,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -86,7 +98,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskController.cs",
+              "ToolTip": "C:\\AgenticDev\\AgenticDev.API\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "Controllers\\TaskController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:43:51.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\AgenticDev\\AgenticDev.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAmwDoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:33:58.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\AgenticDev\\AgenticDev.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-10T12:30:44.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "ReviewerInstruction.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Reviewer\\ReviewerInstruction.cs",
               "RelativeDocumentMoniker": "Agents\\Reviewer\\ReviewerInstruction.cs",
@@ -98,7 +149,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "AiTaskStatus.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Models\\AiTaskStatus.cs",
               "RelativeDocumentMoniker": "Models\\AiTaskStatus.cs",
@@ -110,7 +161,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "AgentOrchestrator.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Services\\AgentOrchestrator.cs",
               "RelativeDocumentMoniker": "Services\\AgentOrchestrator.cs",
@@ -123,19 +174,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "AiTask.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Models\\AiTask.cs",
               "RelativeDocumentMoniker": "Models\\AiTask.cs",
               "ToolTip": "C:\\AgenticDev\\AgenticDev.API\\Models\\AiTask.cs",
               "RelativeToolTip": "Models\\AiTask.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAcwCMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA4wCMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T14:16:40.32Z"
+              "WhenOpened": "2026-12-06T14:16:40.32Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "IDeveloperAgent.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Interfaces\\IDeveloperAgent.cs",
               "RelativeDocumentMoniker": "Interfaces\\IDeveloperAgent.cs",
@@ -147,7 +199,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "IPlannerAgent.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Interfaces\\IPlannerAgent.cs",
               "RelativeDocumentMoniker": "Interfaces\\IPlannerAgent.cs",
@@ -159,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "PlannerAgent.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Planner\\PlannerAgent.cs",
               "RelativeDocumentMoniker": "Agents\\Planner\\PlannerAgent.cs",
@@ -171,7 +223,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "ReviewerAgent.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Reviewer\\ReviewerAgent.cs",
               "RelativeDocumentMoniker": "Agents\\Reviewer\\ReviewerAgent.cs",
@@ -183,7 +235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "ReviewerTools.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Reviewer\\ReviewerTools.cs",
               "RelativeDocumentMoniker": "Agents\\Reviewer\\ReviewerTools.cs",
@@ -195,7 +247,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "IReviewerAgent.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Interfaces\\IReviewerAgent.cs",
               "RelativeDocumentMoniker": "Interfaces\\IReviewerAgent.cs",
@@ -207,7 +259,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "DeveloperAgent.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Developer\\DeveloperAgent.cs",
               "RelativeDocumentMoniker": "Agents\\Developer\\DeveloperAgent.cs",
@@ -219,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "DeveloperInstruction.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Developer\\DeveloperInstruction.cs",
               "RelativeDocumentMoniker": "Agents\\Developer\\DeveloperInstruction.cs",
@@ -231,7 +283,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "IProjectFilesService.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Interfaces\\IProjectFilesService.cs",
               "RelativeDocumentMoniker": "Interfaces\\IProjectFilesService.cs",
@@ -243,7 +295,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "ProjectFilesService.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Services\\ProjectFilesService.cs",
               "RelativeDocumentMoniker": "Services\\ProjectFilesService.cs",
@@ -255,7 +307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "PlannerTools.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Planner\\PlannerTools.cs",
               "RelativeDocumentMoniker": "Agents\\Planner\\PlannerTools.cs",
@@ -267,7 +319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "DeveloperTools.cs",
               "DocumentMoniker": "C:\\AgenticDev\\AgenticDev.API\\Agents\\Developer\\DeveloperTools.cs",
               "RelativeDocumentMoniker": "Agents\\Developer\\DeveloperTools.cs",

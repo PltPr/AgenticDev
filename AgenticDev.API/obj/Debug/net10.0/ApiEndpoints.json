@@ -62,5 +62,15 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AgenticDev.API.Controllers.TaskController",
+    "Method": "GetProjects",
+    "RelativePath": "api/Task/projects",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
   }
 ]

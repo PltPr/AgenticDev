@@ -40,7 +40,7 @@ namespace AgenticDev.API.Controllers
             if (task is null)
                 return NotFound();
 
-            return Ok(task.taskToResponseDto());
+            return Ok(task);
         }
 
         [HttpPost("{id:guid}/approve")]
@@ -70,6 +70,15 @@ namespace AgenticDev.API.Controllers
                 return Conflict("Task cannot be rejected.");
 
             return NoContent();
+        }
+
+        [HttpGet("projects")]
+        public async Task<IActionResult> GetProjects(
+            CancellationToken cancellationToken)
+        {
+            var projects = await _taskService.GetProjectsAsync(cancellationToken);
+
+            return Ok(projects);
         }
     }
 }
